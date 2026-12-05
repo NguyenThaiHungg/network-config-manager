@@ -1,0 +1,2 @@
+# Example inventory only. Do not place real passwords or secrets in this file.
+devices: []

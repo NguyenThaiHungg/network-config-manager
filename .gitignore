@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Runtime network backups may contain sensitive configuration.
+/backups/*
+!/backups/.gitkeep

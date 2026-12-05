@@ -1,0 +1,16 @@
+# Python 3.10+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+PyYAML
+netmiko
+sqlalchemy
+alembic
+cryptography
+
+# Parsing and templating features planned for later phases
+textfsm
+ntc-templates
+jinja2
